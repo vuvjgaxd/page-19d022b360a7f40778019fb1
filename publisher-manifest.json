@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "a84220424f31e20befc3947f",
+  "owner": "vuvjgaxd",
+  "repo": "page-19d022b360a7f40778019fb1",
+  "title": "Wink",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "19d022b360a7f40778019fb1",
+      "a": "Wink",
+      "b": "2027最新官网",
+      "entity": "Wink",
+      "brand": "Wink",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "3fbb985bafc98487577c303f9f09a532f9a86df953f819364e382d1c26907c2a",
+      "content": {
+        "primary_entity": "Wink",
+        "keyword1": "Wink",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_DESCRIPTION": "，Wink 提供基础版、旗舰版与团队版三档订阅，分别覆盖 3 台、5 台与 20 台设备同时在线，月付价格从 ¥15 到 ¥85，年付可享约两个月减免。旗舰版与团队版在流媒体解锁、专线游戏加速和大流量场景上更有余量，适合家庭多设备或小型团队日常跨区使用。",
+          "AI_HERO_SUBTITLE": "Wink 多设备订阅加速",
+          "AI_HERO_INTRO": "Wink 是面向多设备用户的海外加速订阅服务，套餐按流量、设备数与线路类型区分。基础版适合单人日常浏览，旗舰版加入原生流媒体解锁与游戏专线，团队版面向小型协作场景提供高带宽节点与定制路由，选好套餐后按客户端文档配置订阅即可。",
+          "AI_VISUAL_TITLE": "Wink 订阅套餐一览",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 3 至 20 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版含专线游戏加速优化",
+          "AI_HIGHLIGHT_3": "年付约为十个月价格",
+          "AI_FEATURES_TITLE": "套餐与订阅要点",
+          "AI_FEATURES_INTRO": "从设备数量、流量需求和线路类型三方面判断哪一档 Wink 套餐更贴近日常使用。",
+          "AI_FEATURE_TITLE_1": "按设备数选档",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，按常用手机、电脑与平板数量匹配。",
+          "AI_FEATURE_TITLE_2": "按流量场景选档",
+          "AI_FEATURE_TEXT_2": "每月 100GB、300GB 与 1000GB 分别对应轻度浏览、高清流媒体与多人共享的中高负载。",
+          "AI_FEATURE_TITLE_3": "按线路需求选档",
+          "AI_FEATURE_TEXT_3": "旗舰版与团队版提供 IPLC 专线与 VIP 高带宽节点，对延迟敏感的游戏或视频会议更合适。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "Wink 订阅可与常见代理客户端配合使用，请按设备系统挑选对应版本并导入订阅链接。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，旗舰版 ¥35/月，团队版 ¥85/月；年付分别为 ¥150、¥350 与 ¥850，按月流量与设备数递增。",
+          "AI_GUIDE_TITLE": "订阅使用步骤",
+          "AI_GUIDE_INTRO": "Wink 订阅按套餐、适配与导入三个环节处理，先确定版本再匹配客户端。",
+          "AI_STEP_TITLE_1": "选定套餐",
+          "AI_STEP_TEXT_1": "根据日常设备数量和每月流量预估，从基础版、旗舰版或团队版中选择一档下单。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认所用设备系统与客户端版本是否匹配，旗舰版与团队版留意专线节点的线路说明。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "在客户端中导入 Wink 订阅链接，按文档完成节点选择与连接测试，再按需开启流媒体或游戏模式。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "选对 Wink 套餐",
+          "AI_CLOSING_TEXT": "按设备数与流量需求选好版本，导入订阅后即可开始跨区访问。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_QUESTION_1": "Wink 套餐之间主要差别是什么？",
+          "AI_FAQ_ANSWER_1": "主要差别在每月流量、同时在线设备数以及线路等级。基础版 100GB、3 台设备；旗舰版 300GB、5 台设备并含 IPLC 专线；团队版 1000GB、20 台设备。",
+          "AI_FAQ_QUESTION_2": "一个订阅可以几个人一起用？",
+          "AI_FAQ_ANSWER_2": "按同时在线设备数计算，基础版 3 台、旗舰版 5 台、团队版 20 台。多人共用时建议按总设备数选择，避免超出同时在线限制。",
+          "AI_FAQ_QUESTION_3": "年付和月付价格差多少？",
+          "AI_FAQ_ANSWER_3": "基础版月付 ¥15、年付 ¥150/年；旗舰版月付 ¥35、年付 ¥350/年；团队版月付 ¥85、年付 ¥850/年。年付相当于节省约两个月费用。",
+          "AI_FAQ_QUESTION_4": "订阅导入客户端后需要额外设置吗？",
+          "AI_FAQ_ANSWER_4": "导入订阅链接后，一般按客户端文档选择节点与代理模式即可。不同系统客户端界面有差异，以所用客户端的配置说明为准。",
+          "AI_FAQ_QUESTION_5": "团队版适合哪些使用场景？",
+          "AI_FAQ_ANSWER_5": "团队版每月 1000GB 流量、20 台设备同时在线，并含 VIP 专属高带宽节点与企业定制路由，适合小型团队或多终端家庭集中使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--9kqy4sc0ni4aj53f.com",
+    "host": "xn--9kqy4sc0ni4aj53f.com"
+  },
+  "file_hashes": {
+    "index.html": "abeb0ae3840201d9592a4852a8571f98c75c3bc37ce115b3308fcff1114c8fab",
+    "sitemap.xml": "59c975669855e2393181d85ea7112d591fa6f3ce3cc044f9e425b132de179fb0",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "d2bece5fbfbf5a0935e579209dc0babbbdcc4f8aca06b93650ba80a88f0ae5fb",
+    "robots.txt": "464ce215f2a4a7fe14497521b40c87bce8391a415942813eb4b97a9c3e516d98",
+    "dda138879a19e4cc9474a982557362dd.txt": "9c99c1ae5f5bd774ad4f8b0d606b0f1d847f42261e257f71b90e4a90e1285c96"
+  },
+  "revision": "2b0f27d7f99919af965d54a203178b6750503f7db740342bb14a50023db776ec"
+}
